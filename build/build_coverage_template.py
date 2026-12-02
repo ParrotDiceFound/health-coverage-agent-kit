@@ -1,6 +1,6 @@
 """Builds "coverage-comparison-template.xlsx": an anonymized household coverage comparison
-for readers of "How I Used AI to Figure out My Family's Health Insurance". Modeled on Taylor's own
-2027 workbook, with an example household of four and example numbers only (no real people or conditions).
+for readers of "How I Used AI to Figure out My Family's Health Insurance". Laid out like the author's own
+workbook, with a made-up household of four and example numbers only (no real people or conditions).
 
 Tabs: Summary (front, with the vibe-coded disclaimer), Inputs, Care detail (expected care laid out by person, as in
 Taylor's own workbook, then each person's top two major risks),
@@ -740,7 +740,7 @@ def store_answers(path):
                 if isinstance(v, (int, float)):
                     return f'<c r="{ref}"{attrs}><f>{f}</f><v>{v}</v></c>'
                 return f'<c r="{ref}"{attrs} t="str"><f>{f}</f><v>{html.escape(str(v), quote=False)}</v></c>'
-            return re.sub(r'<c r="([A-Z]+\d+)"((?: s="\d+")?)><f>(.*?)</f><v></v></c>', one, xml)
+            return re.sub(r'<c r="([A-Z]+\d+)"((?: s="\d+")?)><f>(.*?)</f><v(?:\s*/>|>\s*</v>)</c>', one, xml)
 
         fd, tmp = tempfile.mkstemp(suffix=".xlsx", dir=os.path.dirname(os.path.abspath(path)))
         os.close(fd)
