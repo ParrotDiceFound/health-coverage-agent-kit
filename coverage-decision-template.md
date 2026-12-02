@@ -83,7 +83,7 @@
 - **Ministry and tier:** [Name, monthly price, your share per event].
 - **Pre-existing rules:** [Lookback period, what's shared in years 1–3, what's exempt].
 - **Never shared:** [Categories excluded for everyone].
-- **Financial check:** [Reserves in months of sharing, membership trend, audit status, verdict: hold, watch or reprice].
+- **Financial check:** [Reserves in months of sharing, audit status, and any warning signs].
 
 ## Tax and HSA
 
@@ -101,7 +101,7 @@
 | Out-of-pocket max per person (family) | [$ ($)] | [...] |
 | Before the deductible | [Copays] | [...] |
 | Key drugs | [Tier, prior authorization] | [...] |
-| Star rating and denial rate | [...] | [...] |
+| Insurer's record (if it was a tiebreaker) | [...] | [...] |
 
 ## Networks
 

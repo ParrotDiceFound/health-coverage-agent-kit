@@ -38,7 +38,7 @@ They were last updated for the plan year in `plan_year`. If the household is cho
 |---|---|---|
 | 1. Expected care and major risks | Each person's expected care for the year, and their big risks with rough yearly odds and bill sizes | Workbook: Care detail and Inputs tabs, and Household options › Major risks by category |
 | 2. Best providers for the big risks | The two best centers for each risk | Workbook: Household options tab, Hospitals by category |
-| 3. Insurance and health sharing options | Setups, quotes, plan terms, network status, a guidelines check for each person, and verdicts on each organization's finances and each insurer's record | Workbook: Inputs and Household options tabs. Plan documents and research folders. Decision document › Open questions |
+| 3. Insurance and health sharing options | Setups, quotes, plan terms, network status, a guidelines check for each person, and a check of each organization's finances | Workbook: Inputs and Household options tabs. Plan documents and research folders. Decision document › Open questions |
 | 4. True after-tax costs | Three views of each setup: a routine year, a routine year plus expected unplanned events (at low, central and high odds), and a one-big-bill year for each person | Workbook: Household options and Summary tabs |
 | 5. Weigh the risks and decide | A red-team of the leading setup, the decision in the human's words, and reminders | Decision document |
 
@@ -150,19 +150,8 @@ This step fills in the workbook's Inputs and Household options tabs: every plan 
    - whether and when pre-existing conditions become shareable after joining
    - membership conditions (statements of belief, tobacco or other lifestyle rules) and conduct exclusions, such as injuries tied to alcohol or drug use. Ask the human whether anyone would fail them
 10. **Check each person against the guidelines.** For every organization, go through the Step 1 care list and each person's history line by line. Mark each item as shared, capped, never shared or pre-existing, in that line's Notes. One exclusion rarely rules an organization out, but anything not fully shared has to be priced, so carry it into Step 4 as a cash cost.
-11. **Health sharing finances.** For a nonprofit, pull its Form 990s for the last five or more years (ProPublica's Nonprofit Explorer has them) and its latest annual report.
-    - **Audit status:** Part XII of each 990 says whether the financial statements were independently audited. A 990 isn't audited, and at least one health sharing organization has filed false ones, so treat a missing or qualified audit as a serious red flag. Draft a written request for the audited statements, for the human to send, only if Part XII shows no audit or another red flag appears.
-    - **Ratios:** compute these in a script: reserves in months of sharing ((cash + investments − liabilities) ÷ (a year's sharing paid ÷ 12)), margin, the share of revenue paid out as sharing, and the membership and revenue trend.
-    - **Warning signs:** announced prorating or sharing backlogs, regulator or court actions, patterns in complaints, and (as a judgment call) reserves under about three months of sharing or falling for three or more years. Check its track record on large needs and whether it has ever changed its guidelines retroactively.
-    - **For-profits:** with no 990, use whatever funding record the organization publishes and how much room its monthly ask leaves under its cap.
-    - **Verdict,** in one line: **hold** (no flags), **watch** (one flag; carry it into Step 5) or **reprice** (a serious flag, or two or more; price the best alternative for the most exposed person before the deadline). List what to re-check next fall.
-12. **Insurer track record.** Score each insurer on the shortlist the same way, with a one-line verdict for each. Use what's published:
-    - **Claim denials:** the share of in-network claims denied, from KFF's yearly analysis of federal transparency data for HealthCare.gov plans. Use the insurer's own row for the state, not its national parent's figure, which can differ by several points.
-    - **Prior authorizations:** the approval and denial rates, and the share of appealed denials that were overturned, from the report each insurer on HealthCare.gov posts every year.
-    - **Complaints and enforcement:** the state insurance department's complaint data by company, where it's published, divided by each insurer's enrollment. Add any disciplinary orders or fines from the last five years.
-    - **Star ratings:** the HealthCare.gov quality rating for each plan.
-    - **Read them as comparisons.** Compare insurers with each other rather than against a state average, and say what each measure misses. Star ratings come from quality measures and member surveys, not which hospitals are in the network. Denial rates include billing errors a practice fixes without the member. Review-site scores are near the bottom for every insurer, so use reviews for recurring themes, not rankings.
-    - **Use it as a tiebreaker.** If two setups are close on cost, prefer the insurer with the better record, and carry the difference into Step 4's admin-time estimate.
+11. **Health sharing finances.** For a nonprofit, read its latest Form 990 (ProPublica's Nonprofit Explorer has them) and annual report, and work out its reserves in months of sharing: cash and investments minus liabilities, divided by a month of sharing paid. For a for-profit, use whatever funding record it publishes. Look for warning signs: announced prorating or sharing backlogs, regulator or court actions, guidelines changed retroactively, no independent audit (Part XII of the 990), and reserves under about three months or falling. Carry any flag into Step 5.
+12. **Insurer track record, as a tiebreaker.** If two setups are close on cost, compare the insurers' records from public data (claim denial rates, state complaints and HealthCare.gov star ratings) and prefer the better one.
 
 ## Step 4: Calculate True After-Tax Costs
 
