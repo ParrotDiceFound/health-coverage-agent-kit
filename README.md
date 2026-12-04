@@ -1,6 +1,6 @@
 # Health Coverage Agent Kit
 
-This is the companion to "How I Used AI to Figure out My Family's Health Insurance," my guide to choosing health coverage when you're self-employed, on [my newsletter](https://taylorpearson.substack.com). It holds the instructions I give my AI agent each fall and the two templates it works from.
+This is the companion to "How I Used AI to Figure out My Family's Health Insurance," my guide to choosing health coverage when you're self-employed, on [my newsletter](https://taylorpearson.substack.com/p/how-i-used-ai-to-figure-out-my-familys). It holds the instructions I give my AI agent each fall and the two templates it works from.
 
 - `agent-instructions.md`: instructions written to an AI agent. Give your agent the link rather than reading it yourself.
 - `coverage-comparison-template.xlsx`: the comparison spreadsheet, filled in with an example household of four. Inputs are in blue. It opens in Excel, Numbers or Google Sheets.

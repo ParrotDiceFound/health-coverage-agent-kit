@@ -3,7 +3,7 @@ title: "Choosing health coverage for a self-employed household: instructions for
 plan_year: 2027
 version: 2027.1
 last_updated: 2026-12-02
-article: https://taylorpearson.substack.com
+article: https://taylorpearson.substack.com/p/how-i-used-ai-to-figure-out-my-familys
 repository: https://github.com/ParrotDiceFound/health-coverage-agent-kit
 source: https://raw.githubusercontent.com/ParrotDiceFound/health-coverage-agent-kit/main/agent-instructions.md
 templates:
